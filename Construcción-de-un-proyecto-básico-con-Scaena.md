@@ -29,7 +29,7 @@ Algo que debe ejecutarse si o si en este método es la actualización de la inte
 Luego lo demás que se ponga en este método puede variar de implementación en implementación, per algunos elementos comunes son por ejemplo, de contarse con una escena, puede ejecutarse ```scene->update()``` para actualizar todos los objetos de la escena, y de contarse con una cámara activa, puede ejecutarse ```camara.update()``` entre otras cosas.
 
 ***Renderizado:*** Se debe implementar el método ***OnRender()*** en myWindow, el cual el framework lo ejecutará una vez por frame. En este método solo debe ejecutarse tareas de renderizado (es decir dibujado en pantalla).
-Si bien en este método puede ejecutarse cualquier tarea de renderizado que se desee, la verdad es que si se cuenta con un Render Pipeline, lo mas probable es que lo único que se ejecute sea: ```renderPipeline->render()```.
+Si bien en este método puede ejecutarse cualquier tarea de renderizado que se desee, la verdad es que si se cuenta con un Render Pipeline, lo mas probable es que lo único que se ejecute sea: ```renderPipeline->render()``` _(Ver los documentos de Render Pipeline para mas información)_.
 
 
 

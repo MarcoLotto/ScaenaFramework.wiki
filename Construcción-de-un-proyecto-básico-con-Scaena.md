@@ -31,6 +31,8 @@ Luego lo demás que se ponga en este método puede variar de implementación en 
 ***Renderizado:*** Se debe implementar el método ***OnRender()*** en myWindow, el cual el framework lo ejecutará una vez por frame. En este método solo debe ejecutarse tareas de renderizado (es decir dibujado en pantalla).
 Si bien en este método puede ejecutarse cualquier tarea de renderizado que se desee, la verdad es que si se cuenta con un Render Pipeline, lo mas probable es que lo único que se ejecute sea: ```renderPipeline->render()``` _(Ver los documentos de Render Pipeline para mas información)_.
 
+***User Input:*** Scaena permite reconocer múltiples tipos de entradas como por teclado, mouse y touch (incluido multitouch). Para los casos mas usuales, con las entradas por teclado y mouse será suficiente (ya que Android e IOS responden al mouse event con el touch), pero si la aplicación necesita información mas precisa de los toques en dispositivos móviles (como tiempos de toque o información de multitouch) entonces se puede implementar el método ***OnTouchEvent()***. Para eventos de mouse y teclado existen por ejemplo ***OnMouseUp()*** y ***OnKeyUp()*** respectivamente.
+
 
 
 

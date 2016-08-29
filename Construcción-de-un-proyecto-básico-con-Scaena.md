@@ -1,4 +1,4 @@
-Nota: Todo lo referido en este documento puede verse funcionando en el proyecto ExampleProject de este repositorio.
+Nota: Todo lo referido en este documento puede verse funcionando en el proyecto _ExampleProject_ de este repositorio.
 
 ### Bases de un proyecto
 El punto de entrada de todo proyecto que utilice Scaena, es una clase llamada myWindow (el .h debe llamarse también myWindow.h) que debe heredar de WindowConnector. 

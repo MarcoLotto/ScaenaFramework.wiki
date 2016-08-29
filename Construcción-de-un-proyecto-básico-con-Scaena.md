@@ -1,5 +1,3 @@
-## Construcción de un proyecto básico con Scaena
-
 Nota: Todo lo referido en este documento puede verse funcionando en el proyecto ExampleProject de este repositorio.
 
 ### Bases de un proyecto

@@ -4,31 +4,23 @@ Estos métodos son definidos en WindowConnector y pueden ser implementados en la
 
 Invocado cuando se cierra la aplicación: `void OnClose(void)`
       
-Called when Mouse button is pressed: `void OnMouseDown(int button, int x, int y)`
+Invocado cuando el botón del mouse es presionado: `void OnMouseDown(int button, int x, int y)`
       
-    //! Called when Mouse button is released
-    void OnMouseUp(int button, int x, int y)
+Invocado cuando el botón del mouse es liberado: `void OnMouseUp(int button, int x, int y)`
       
-    //! Called when Mouse is moved (without pressing any button)
-    void OnMouseMove(int x, int y)
+Invocado cuando se mueve el mouse: `void OnMouseMove(int x, int y)`
       
-    //! Called while Left Mouse button is pressed.
-    void OnLeftMouseDrag(int x, int y)
+Invocado cuando se presiona el boton izquierdo del mouse: `void OnLeftMouseDrag(int x, int y)`
       
-    //! Called when mouse wheel is used
-    void OnMouseWheel(int nWheelNumber, int nDirection, int x, int y)
+Invocado cuando se utiliza la rueda del mouse: `void OnMouseWheel(int nWheelNumber, int nDirection, int x, int y)`
       
-    //! Called when a key is pressed on keyboard
-    void OnKeyDown(int nKey, char cAscii)
+Invocado cuando se presiona una tecla del teclado: `void OnKeyDown(int nKey, char cAscii)`
       
-    //! Called when a key is released on keyboard
-    void OnKeyUp(int nKey, char cAscii) 
+Invocado cuando se suelta una tecla del teclado: `void OnKeyUp(int nKey, char cAscii)`
 	
-	//! Es llamado cuando se realiza un evento con una pantalla o panel tactil
-	void OnTouchEvent(TouchEvent* event)
+Invocado cuando se realiza un evento con una pantalla o panel táctil:	`void OnTouchEvent(TouchEvent* event)`
 
-	//! Actualiza la informacion de los sensore
-	void OnSensorsUpdate(SensorsData data)
+Invocado regularmente para actualizar la información de los sensores: `void OnSensorsUpdate(SensorsData data)`
       
     // ***Comandos****************
       

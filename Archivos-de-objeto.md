@@ -26,47 +26,47 @@ En donde el atributo ***id*** es obligatorio e identifica al objecto en el códi
 Dentro de los tags de Object, debemos colocar uno o mas tags de ***Mesh***, que identificará las propiedades cada mesh dentro del archivo referenciado por mesh path.
 ```
 <Mesh name="shipWings">
-		<Material>
-			<Ambient>0.4</Ambient>
-			<Diffuse>0.6</Diffuse>
-			<Specular>0.9</Specular>
-		</Material>
+	<Material>
+		<Ambient>0.4</Ambient>
+		<Diffuse>0.6</Diffuse>
+		<Specular>0.9</Specular>
+	</Material>
 
-		<Texture>
-			<UVTranslation>
-				<X>0</X>
-				<Y>0</Y>
-			</UVTranslation>
-			<UVScale>
-				<X>1</X>
-				<Y>1</Y>
-			</UVScale>
-			<UVRotation>
-				<X>0</X>
-				<Y>0</Y>
-			</UVRotation>
-			<DiffuseMap>
-				<Map>./Textures/Difusas/wings_texture.png</Map>
-			</DiffuseMap>
-		</Texture>
+	<Texture>
+		<UVTranslation>
+			<X>0</X>
+			<Y>0</Y>
+		</UVTranslation>
+		<UVScale>
+			<X>1</X>
+			<Y>1</Y>
+		</UVScale>
+		<UVRotation>
+			<X>0</X>
+			<Y>0</Y>
+		</UVRotation>
+		<DiffuseMap>
+			<Map>./Textures/Difusas/wings_texture.png</Map>
+		</DiffuseMap>
+	</Texture>
 
-		<Transformations>
-			<Translation>
-				<X>0</X>
-				<Y>0</Y>
-				<Z>-5</Z>
-			</Translation>
-			<Rotation>
-				<X>0</X>
-				<Y>0</Y>
-				<Z>0</Z>
-			</Rotation>
-			<Scale>
-				<X>0.03</X>
-				<Y>0.03</Y>
-				<Z>0.03</Z>
-			</Scale>
-		</Transformations>
+	<Transformations>
+		<Translation>
+			<X>0</X>
+			<Y>0</Y>
+			<Z>-5</Z>
+		</Translation>
+		<Rotation>
+			<X>0</X>
+			<Y>0</Y>
+			<Z>0</Z>
+		</Rotation>
+		<Scale>
+			<X>0.03</X>
+			<Y>0.03</Y>
+			<Z>0.03</Z>
+		</Scale>
+	</Transformations>
 </Mesh>
 ```
 
@@ -74,9 +74,9 @@ Como se puede observar en el código anterior, cada tag de Mesh tiene su atribut
 
 ### Tag de Material del Mesh
 En el ejemplo anterior, se puede ver que dentro del tag de Mesh, existe un tag de Material, esto define como se comportará el mesh ante la luz. 
-El factor de ***Ambient*** define la intensidad que tendrá los colores del mesh incluso cuando no se le aplique luz directamente. Valores cercanos a cero, hará que al no aplicarle luz directamente sobre el objeto, este se vea negro, mientras que valores cercanos a 1 hará que los colores se vean muy saturados.
-El factor ***Diffuse*** definirá como variará la intensidad del color del mesh al aplicarle luz directamente sobre el. Un factor cercano a 1 hará que al aplicarle luz sobre el objeto, los colores de este se saturen, mientras que valores cercanos a creo, hará que no le afecte el aplicarle luz sobre el mismo.   
-El factor ***Specular*** definirá si el material tiene reacciones a la luz mas cercanas a una superficie muy pulida como un metal al aplicarle valores cercanos a 1 de specular, mientras que con valores mas cercanos a cero, los colores del mesh se comportarán como un material rugoso, como la madera al aplicarle luz sobre este.
+* El factor de ***Ambient*** define la intensidad que tendrá los colores del mesh incluso cuando no se le aplique luz directamente. Valores cercanos a cero, hará que al no aplicarle luz directamente sobre el objeto, este se vea negro, mientras que valores cercanos a 1 hará que los colores se vean muy saturados.
+* El factor ***Diffuse*** definirá como variará la intensidad del color del mesh al aplicarle luz directamente sobre el. Un factor cercano a 1 hará que al aplicarle luz sobre el objeto, los colores de este se saturen, mientras que valores cercanos a creo, hará que no le afecte el aplicarle luz sobre el mismo.   
+* El factor ***Specular*** definirá si el material tiene reacciones a la luz mas cercanas a una superficie muy pulida como un metal al aplicarle valores cercanos a 1 de specular, mientras que con valores mas cercanos a cero, los colores del mesh se comportarán como un material rugoso, como la madera al aplicarle luz sobre este.
 
 ### Tag de Texture del Mesh
 

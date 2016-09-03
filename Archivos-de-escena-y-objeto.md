@@ -47,31 +47,31 @@ Un ejemplo mas completo de un archivo de escena podría ser:
 ```
 <Scene name="nombreDeMiEscena">
     <Object path="Definitions/Objects/sofa.xml">
-	<Transformations>
-		<Translation><X>2.1</X><Y>3.1</Y><Z>0.23</Z></Translation>
-		<Rotation><X>0</X><Y>0</Y><Z>336.5</Z></Rotation>
-		<Scale><X>0.9</X><Y>0.9</Y><Z>0.9</Z></Scale>
-	</Transformations>
+        <Transformations>
+                <Translation><X>2.1</X><Y>3.1</Y><Z>0.23</Z></Translation>
+                <Rotation><X>0</X><Y>0</Y><Z>336.5</Z></Rotation>
+                <Scale><X>0.9</X><Y>0.9</Y><Z>0.9</Z></Scale>
+        </Transformations>
     </Object>
 
     <Object path="Definitions/Objects/mesitaDeCafe.xml">
-	<Transformations>
-		<Translation><X>0</X><Y>1</Y><Z>0.3</Z></Translation>
-		<Rotation><X>0</X><Y>0</Y><Z>0</Z></Rotation>
-		<Scale><X>0.7</X><Y>0.7</Y><Z>0.7</Z></Scale>
-	</Transformations>
+        <Transformations>
+                <Translation><X>0</X><Y>1</Y><Z>0.3</Z></Translation>
+                <Rotation><X>0</X><Y>0</Y><Z>0</Z></Rotation>
+                <Scale><X>0.7</X><Y>0.7</Y><Z>0.7</Z></Scale>
+        </Transformations>
     </Object>
 
     <Light type="PointDiffuse">
-	<Position><X>0.3</X><Y>2.5</Y><Z>2</Z></Position>
-	<Intensity><X>0.6</X><Y>0.6</Y><Z>0.6</Z></Intensity>
+        <Position><X>0.3</X><Y>2.5</Y><Z>2</Z></Position>
+        <Intensity><X>0.6</X><Y>0.6</Y><Z>0.6</Z></Intensity>
     </Light>
 
     <Light type="Spot">
-	<Position><X>0.6</X><Y>-2.4</Y><Z>3</Z></Position>
-	<Direction><X>0</X><Y>-0.3</Y><Z>-0.953939</Z></Direction>
-	<Intensity><X>0.2</X><Y>0.21</Y><Z>0.2</Z></Intensity>
-	<Factor>7</Factor>
+        <Position><X>0.6</X><Y>-2.4</Y><Z>3</Z></Position>
+        <Direction><X>0</X><Y>-0.3</Y><Z>-0.953939</Z></Direction>
+        <Intensity><X>0.2</X><Y>0.21</Y><Z>0.2</Z></Intensity>
+        <Factor>7</Factor>
     </Light>
 </Scene>
 ```

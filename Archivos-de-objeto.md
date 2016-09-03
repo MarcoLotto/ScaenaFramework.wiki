@@ -24,37 +24,28 @@ Todo archivo de definición de objeto tiene un cuerpo como el siguiente:
 En donde el atributo ***id*** es obligatorio e identifica al objecto en el código, así como el ***meshPath*** que identifica al archivo de modelo o mesh a renderizar (mas sobre meshes en en apartado ***Mesh***).
 
 Dentro de los tags de Object, debemos colocar uno o mas tags de ***Mesh***, que identificará las propiedades cada mesh dentro del archivo referenciado por mesh path.
-
+```
 <Mesh name="Body">
 		<Material>
 			<Ambient>0.4</Ambient>
-
 			<Diffuse>0.6</Diffuse>
-
 			<Specular>0.9</Specular>
-
 			<Bright>0</Bright>
 		</Material>
 
 		<Texture>
 			<UVTranslation>
 				<X>0</X>
-
 				<Y>0</Y>
 			</UVTranslation>
-
 			<UVScale>
 				<X>1</X>
-
 				<Y>1</Y>
 			</UVScale>
-
 			<UVRotation>
 				<X>0</X>
-
 				<Y>0</Y>
 			</UVRotation>
-
 			<DiffuseMap>
 				<Map>./Textures/Difusas/door_mtl1_diffcol.png</Map>
 			</DiffuseMap>
@@ -63,26 +54,20 @@ Dentro de los tags de Object, debemos colocar uno o mas tags de ***Mesh***, que 
 		<Transformations>
 			<Translation>
 				<X>0</X>
-
 				<Y>0</Y>
-
 				<Z>-5</Z>
 			</Translation>
-
 			<Rotation>
 				<X>0</X>
-
 				<Y>0</Y>
-
 				<Z>0</Z>
 			</Rotation>
 
 			<Scale>
 				<X>0.03</X>
-
 				<Y>0.03</Y>
-
 				<Z>0.03</Z>
 			</Scale>
 		</Transformations>
-
+</Mesh>
+```

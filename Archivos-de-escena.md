@@ -10,7 +10,7 @@ Donde filename es la ruta al archivo de definición de escena. Un ejemplo de est
 
 Esto instanciará una escena nueva con todos los objetos y luces que indique este archivo (lo único a tener en cuenta es que debe asignarse una cámara activa a la escena, ver el apartado de ***Escena*** para mas información).
 
-### Archivos de escena
+### Estructura de un archivo de escena
 Los archivos de escena son aquellos que definen como esta compuesta una escena, es decir, que objetos compondrán a esta, su transformación en el mundo (posición, rotación y escala) y todas las luces con sus transformaciones y características.
 
 Todo archivo de definición de escena tiene la siguiente estructura básica:

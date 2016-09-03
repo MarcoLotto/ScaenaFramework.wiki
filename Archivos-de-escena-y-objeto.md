@@ -76,3 +76,4 @@ Un ejemplo mas completo de un archivo de escena podría ser:
 </Scene>
 ```
 
+En este archivo se agregan dos objetos a la escena, cada uno referenciando a su archivo de definición de objeto por el atributo ***path*** del tag Object, y dos luces, una de tipo puntual difusa y otra de tipo spot (la cual a diferencia de una puntual tiene una dirección y una amplitud o factor de apertura del foco de luz).

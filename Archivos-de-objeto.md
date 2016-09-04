@@ -131,66 +131,66 @@ Un ejemplo básico (pero completo) de un archivo de definición de objeto podrí
 ```
 <Object id="ship" class="Object" meshPath="Modelos/shipModel.smf">
     <Mesh name="shipWings">
-	<Material>
-		<Ambient>0.4</Ambient>
-		<Diffuse>0.6</Diffuse>
-		<Specular>0.9</Specular>
-	</Material>
+        <Material>
+                <Ambient>0.4</Ambient>
+                <Diffuse>0.6</Diffuse>
+                <Specular>0.9</Specular>
+        </Material>
 
-	<Texture>
-		<UVTranslation> <X>0</X> <Y>0</Y> </UVTranslation>
-		<UVScale> <X>1</X> <Y>1</Y> </UVScale>
-		<UVRotation> <X>0</X> <Y>0</Y> </UVRotation>
-		<DiffuseMap> <Map>./Textures/Difusas/wings_texture.png</Map> </DiffuseMap>
-	</Texture>
+        <Texture>
+                <UVTranslation> <X>0</X> <Y>0</Y> </UVTranslation>
+                <UVScale> <X>1</X> <Y>1</Y> </UVScale>
+                <UVRotation> <X>0</X> <Y>0</Y> </UVRotation>
+                <DiffuseMap> <Map>./Textures/Difusas/wings_texture.png</Map> </DiffuseMap>
+        </Texture>
 
-	<Transformations>
-		<Translation> <X>0</X> <Y>0</Y> <Z>-5</Z> </Translation>
-		<Rotation> <X>0</X> <Y>0</Y> <Z>0</Z> </Rotation>
-		<Scale> <X>0.03</X> <Y>0.03</Y> <Z>0.03</Z> </Scale>
-	</Transformations>
+        <Transformations>
+                <Translation> <X>0</X> <Y>0</Y> <Z>-5</Z> </Translation>
+                <Rotation> <X>0</X> <Y>0</Y> <Z>0</Z> </Rotation>
+                <Scale> <X>0.03</X> <Y>0.03</Y> <Z>0.03</Z> </Scale>
+        </Transformations>
     </Mesh>
-
+  
     <Mesh name="shipCabin">
-	<Material>
-		<Ambient>0.3</Ambient>
-		<Diffuse>0.5</Diffuse>
-		<Specular>0.5</Specular>
-	</Material>
+       <Material>
+                <Ambient>0.3</Ambient>
+                <Diffuse>0.5</Diffuse>
+                <Specular>0.5</Specular>
+       </Material>
 
-	<Texture>
-		<UVTranslation> <X>0</X> <Y>0</Y> </UVTranslation>
-		<UVScale> <X>1</X> <Y>1</Y> </UVScale>
-		<UVRotation> <X>0</X> <Y>0</Y> </UVRotation>
-		<DiffuseMap> <Map>./Textures/Difusas/cabin_texture.png</Map> </DiffuseMap>
-	</Texture>
+       <Texture>
+                <UVTranslation> <X>0</X> <Y>0</Y> </UVTranslation>
+                <UVScale> <X>1</X> <Y>1</Y> </UVScale>
+                <UVRotation> <X>0</X> <Y>0</Y> </UVRotation>
+                <DiffuseMap> <Map>./Textures/Difusas/cabin_texture.png</Map> </DiffuseMap>
+        </Texture>
 
-	<Transformations>
-		<Translation> <X>0</X> <Y>0</Y> <Z>-5</Z> </Translation>
-		<Rotation> <X>0</X> <Y>0</Y> <Z>90</Z> </Rotation>
-		<Scale> <X>0.1</X> <Y>0.1</Y> <Z>0.15</Z> </Scale>
-	</Transformations>
+        <Transformations>
+                <Translation> <X>0</X> <Y>0</Y> <Z>-5</Z> </Translation>
+                <Rotation> <X>0</X> <Y>0</Y> <Z>90</Z> </Rotation>
+                <Scale> <X>0.1</X> <Y>0.1</Y> <Z>0.15</Z> </Scale>
+        </Transformations>
     </Mesh>
 
     <Light type="Point">
-	<Position>
-		<X>-1.5</X>
-		<Y>4.4</Y>
-		<Z>-1.7</Z>
-	</Position>
+        <Position>
+                <X>-1.5</X>
+                <Y>4.4</Y>
+                <Z>-1.7</Z>
+        </Position>
 
-	<Intensity>
-		<X>0.4</X>
-		<Y>1.6</Y>
-		<Z>1.6</Z>
-	</Intensity>
+        <Intensity>
+                <X>0.4</X>
+                <Y>1.6</Y>
+                <Z>1.6</Z>
+        </Intensity>
     </Light>
 
     <Light type="Spot">
-	<Position> <X>-2.3</X> <Y>7.2</Y> <Z>-3</Z> </Position>
-	<Direction> <X>-0.432658</X> <Y>0.874949</Y> <Z>-0.217419</Z> </Direction>
-	<Intensity> <X>2</X> <Y>0.4</Y> <Z>0.4</Z> </Intensity>
-	<Factor>4</Factor>
+        <Position> <X>-2.3</X> <Y>7.2</Y> <Z>-3</Z> </Position>
+        <Direction> <X>-0.432658</X> <Y>0.874949</Y> <Z>-0.217419</Z> </Direction>
+        <Intensity> <X>2</X> <Y>0.4</Y> <Z>0.4</Z> </Intensity>
+        <Factor>4</Factor>
     </Light>
 </Object>
 ```

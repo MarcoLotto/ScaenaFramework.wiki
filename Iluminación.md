@@ -3,7 +3,7 @@ La iluminación es un componente esencial de toda escena. Nosotros somos capaces
 En Scaena existen cuatro tipos diferentes de luces las cuales se pueden aplicar tanto a escenas como a objetos. En el caso de las escenas estas luces permanecerán estáticas salvo que se les aplique una transformación explicita, mientras que las luces aplicadas a los objetos se verán transformadas cuando el objeto sea transformado (trasladado, rotado, o escalado).
 
 ### Tipos de luces
-* ***Puntuales:***
-* ***Puntuales difusas:***
-* ***Direccionales:***
-* ***Spot:*** 
+* ***Puntuales:*** Las luces puntuales son aquellas que no tienen dirección, si no que son solo un punto en el espacio (tampoco tienen por tanto rotación ni escala, solo translación). Iluminarán todos los puntos a su alrededor en todas las direcciones y a mayor intensidad se le asigne, mas lejos iluminarán (por defecto, este tipo de iluminación pierde efecto al alejarse del punto de iluminación). Esta luz computa el factor de specular en los objetos que ilumina (el efecto simil a metal pulido).
+* ***Puntuales difusas:*** Este tipo de luz es análoga a la puntual, con la diferencia de que no computa el factor de specular en los objetos que ilumina, si no que solo el factor difuso. Esto hace que los objetos que tienen valores de factor specular en su material no se aplique el mismo para esta luz. La ventaja de este tipo de luz frente a las puntuales comunes, es que son mucho mas baratas computacionalmente, y pueden quedar hasta mejor que las anteriores a la hora de simular iluminación ambiente como complemento a otras luces de la escena.
+* ***Direccionales:*** Este tipo de luz es la mas barata computacionalmente de todas y simula por ejemplo la luz del sol. No tiene una posición en el espacio, si no que solo tiene una dirección e iluminará a todos los objetos de la escena. Tiene además una intensidad RGB pero a diferencia de las otras luces, la intensidad de esta no se ve afectada por la distancia a la misma (es decir no decrementa con la distancia del objeto a la luz).
+* ***Spot:*** Este tipo de luz son las mas caras computacionalmente y simulan un foco de luz dirigido como por ejemplo el de una linterna. Quedan usualmente muy bien en las escenas y tienen una posición, una dirección, una intensidad y un factor que identifica el radio de apertura de la luz. 

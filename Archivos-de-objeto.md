@@ -16,11 +16,11 @@ La otra forma de utilizar un archivo de objecto es como dijimos, utilizando el t
 
 ### Estructura de un archivo de objeto
 Todo archivo de definición de objeto tiene un cuerpo como el siguiente:
-
+```
 <Object id="ship" class="Object" meshPath="Modelos/shipModel.smf">
 
 </Object>
-
+```
 En donde el atributo ***id*** es obligatorio e identifica al objecto en el código, así como el ***meshPath*** que identifica al archivo de modelo o mesh a renderizar (mas sobre meshes en en apartado ***Mesh***).
 
 Dentro de los tags de Object, debemos colocar uno o mas tags de ***Mesh***, que identificará las propiedades cada mesh dentro del archivo referenciado por mesh path.

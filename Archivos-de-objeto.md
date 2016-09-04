@@ -94,9 +94,9 @@ Este tag identifica las transformaciones locales que se le aplica a este mesh. E
 Al crear los modelos o mesh en programas de modelado como 3D Studio Max, es posible definir jerarquias de mesh, es decir que un mesh sea hijo de otro mesh padre. Esto ocasionará que las transformaciones aplicadas al mesh padre también afectarán a las del hijo, pero no de manera inversa. En estos casos, la forma de definir los mesh es diferente. Debe respetarse las jerarquías de los mesh, y en el caso de tener padres e hijos debe realizarse algo como lo siguiente:
 ```
 <Mesh name="meshPadre">
-	<Material> ... </Material>
-	<Texture> ... </Texture>
-	<Transformations> ... </Transformations>
+        <Material> ... </Material>
+        <Texture> ... </Texture>
+        <Transformations> ... </Transformations>
 
         <Mesh name="meshHijo1">
 	      <Material> ... </Material>

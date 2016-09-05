@@ -1,3 +1,15 @@
 Scaena es un framework destinado a realizar aplicaciones multiplataforma con fuerte contenido gráfico (actualmente soportando Windows, Linux, Android 4.1 en adelante e IOS), pero pudiendo extenderse a casi cualquier plataforma que soporte C++ como lenguaje nativo.
 
 ¿A que me refiero con fuerte contenido gráfico? Es decir aplicaciones cuyo principal objetivo sea renderizar en pantalla contenido en 3D / 2D. Podría ser por ejemplo una aplicación para diseño de viviendas para arquitectura, un simulador de vuelo, juegos, etc.
+
+Si es la primera vez que accede a esta wiki recomendamos utilizar este orden para los temas:
+
+* [Construcción de un proyecto básico con Scaena](https://github.com/MarcoLotto/ScaenaFramework/wiki/1.-Construcci%C3%B3n-de-un-proyecto-b%C3%A1sico-con-Scaena)
+* [Escenas](https://github.com/MarcoLotto/ScaenaFramework/wiki/Escenas)
+* [Archivos de escena](https://github.com/MarcoLotto/ScaenaFramework/wiki/Archivos-de-escena)
+* [Archivos de objeto](https://github.com/MarcoLotto/ScaenaFramework/wiki/Archivos-de-objeto)
+* [Iluminación](https://github.com/MarcoLotto/ScaenaFramework/wiki/Iluminaci%C3%B3n)
+* [Objetos](https://github.com/MarcoLotto/ScaenaFramework/wiki/Objetos)
+* [Meshes](https://github.com/MarcoLotto/ScaenaFramework/wiki/Meshes)
+* [Scaena Model Files (SMF)](https://github.com/MarcoLotto/ScaenaFramework/wiki/Scaena-Model-Files-(SMF))
+* [Input & Output del dispositivo](https://github.com/MarcoLotto/ScaenaFramework/wiki/Input-&-Output-del-dispositivo)

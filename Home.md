@@ -2,7 +2,7 @@ Scaena es un framework destinado a realizar aplicaciones multiplataforma con fue
 
 ¿A que me refiero con fuerte contenido gráfico? Es decir aplicaciones cuyo principal objetivo sea renderizar en pantalla contenido en 3D / 2D. Podría ser por ejemplo una aplicación para diseño de viviendas para arquitectura, un simulador de vuelo, juegos, etc.
 
-Si es la primera vez que accede a esta wiki recomendamos utilizar este orden para los temas:
+Si es la primera vez que accede a esta wiki recomendamos utilizar este orden para los temas y basarse en el proyecto ***ExampleProject*** que se encuentra en este repositorio:
 
 * [Construcción de un proyecto básico con Scaena](https://github.com/MarcoLotto/ScaenaFramework/wiki/Construcci%C3%B3n-de-un-proyecto-b%C3%A1sico-con-Scaena)
 * [Escenas](https://github.com/MarcoLotto/ScaenaFramework/wiki/Escenas)

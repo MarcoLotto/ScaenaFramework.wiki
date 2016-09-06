@@ -12,4 +12,7 @@ Si es la primera vez que accede a esta wiki recomendamos utilizar este orden par
 * [Objetos](https://github.com/MarcoLotto/ScaenaFramework/wiki/Objetos)
 * [Meshes](https://github.com/MarcoLotto/ScaenaFramework/wiki/Meshes)
 * [Scaena Model Files (SMF)](https://github.com/MarcoLotto/ScaenaFramework/wiki/Scaena-Model-Files-(SMF))
+* [Cámaras](https://github.com/MarcoLotto/ScaenaFramework/wiki/C%C3%A1maras)
+* [Render Pipeline](https://github.com/MarcoLotto/ScaenaFramework/wiki/Render-Pipeline)
+* [Render Stages](https://github.com/MarcoLotto/ScaenaFramework/wiki/Render-Stages)
 * [Input & Output del dispositivo](https://github.com/MarcoLotto/ScaenaFramework/wiki/Input-&-Output-del-dispositivo)

@@ -16,3 +16,15 @@ Si es la primera vez que accede a esta wiki recomendamos utilizar este orden par
 * [Render Pipeline](https://github.com/MarcoLotto/ScaenaFramework/wiki/Render-Pipeline)
 * [Render Stages](https://github.com/MarcoLotto/ScaenaFramework/wiki/Render-Stages)
 * [Input & Output del dispositivo](https://github.com/MarcoLotto/ScaenaFramework/wiki/Input-&-Output-del-dispositivo)
+
+Además si se desea un desarrollo y entendimiento mayor del framework, se cuenta con la documentación de arquitectura, la cual contiene descripciones, diagramas de clase/secuencia y decisiones de diseño para los módulos más importantes del sistema. A continuación se detallan los mismos:
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()

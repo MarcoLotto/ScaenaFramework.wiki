@@ -128,3 +128,24 @@ renderPipelineImp->updatePipelineScheme();
 En el ejemplo anterior podemos ver que en el caso del deferred stage, es necesario instanciar una etapa de iluminación. Esta etapa de iluminación será ***PhongLightingStage*** pero podría implementarse cualquier otro método con facilidad ya que no está acoplado a la geometría.
 En resumen, simplemente creamos el GeometryDeferredStage, luego la etapa de iluminación con PhongLightingStage dándole como dependencia la etapa de geometría, el tamaño de pantalla y la escena para conseguir las luces y la agregamos como ***after geometry stage***. 
 
+### Configuración de Render Pipeline con DepthOfFieldStage
+El depth of field es un efecto en el cual el blur se aplica a medida que la geometría se aleja del punto de visión de la cámara (o a la inversa, depende como se configure). Es decir, objetos o puntos cercanos los veremos con normalidad, mientras que los mas lejanos los veremos cada vez mas borrosos. Este es un efecto que queda muy bien visualmente y nos permite disminuir detalles en la lejanía sin que sea tan notorio, mejorando así la performance.
+Notar que para aplicar este stage ***es necesario utilizar un Deferred Stage*** ya que utiliza metadata generada por este.
+
+Como la configuración de pipeline es análoga a todos los ejemplos anteriores, nos limitaremos a mostrar únicamente la creación de este stage en particular.
+
+DepthOfFieldStage* ExamplePipelineBuilder::getFarDepthofFieldStage(DeferredGeometryStage* geometryStage, BackBufferWriterStage* lastStage, vec2 size){
+	DepthOfFieldStage* depthOfFieldStage = new DepthOfFieldStage(geometryStage, lastStage, size.x, size.y, 5.0f, 7.0f, false);
+	depthOfFieldStage->setBlurFalloff(1.0f);
+	return depthOfFieldStage;
+}
+
+Esto nos devolverá un DepthOfFieldStage el cual ***aplicará blur a la distancia***. Tener en cuenta que debe agregarse al pipeline como un ***after geometry stage***. Se puede apreciar que se le debe indicar cual es la etapa de geometría, también cual es el último stage aplicado, el tamaño de pantalla, el factor de blur, la distancia focal a la cual comenzará a aplicarse el blur y por último un indicador de si se quiere hacer blur en la cercanía (true) o el la lejanía (false).
+Por ultimo opcionalmente se puede definir un blur falloff. Este es el factor de decaimiento del blur (es decir que tan rápido llegara el blur a su máximo una vez alcanzado depthAtBlurStart).
+
+Para mayor claridad, dejamos la firma del constructor de este stage:
+
+DepthOfFieldStage(GeometryStage* geometryStage, BackBufferWriterStage* previousStage, int imageWidth, int imageHeight, float blurFactor, float depthAtBlurStart, bool blurToFront);
+	
+Si se quiere hacer que el depth of field se aplique a objetos cercanos debe modificarse el último parámetro de la firma (blurToFront) a true (ejemplo de esto en ExampleProject).
+

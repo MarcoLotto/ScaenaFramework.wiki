@@ -1,4 +1,5 @@
 ![](https://github.com/MarcoLotto/ScaenaFramework/blob/master/Documentation/WikiImages/Api.png)
+
 El módulo de API gráfica, consiste en armar el esqueleto inicial del proyecto y construir las clases que permitirán que el framework sea independiente del API gráfica a utilizar, por lo que podría adaptarse a una gran cantidad de dispositivos.
 Para el alcance de este trabajo, se implementará para OpenGL 4.2, OpenGL ES 2 y OpenGL ES 3. Con estas implementaciones se cubre gran parte del mercado de aplicaciones (funcionará en dispositivos como los Iphone más antiguos que el 6, gracias a OpenGL ES 2) y se aprovechará aquellos dispositivos que soporten OpenGL ES 3 (Como Iphone 6 y superiores o Android 4.3 y superiores dependiendo del fabricante). A su vez en PC se hará uso de OpenGL 4.2.
 

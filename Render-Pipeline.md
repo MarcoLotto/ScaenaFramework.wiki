@@ -15,33 +15,50 @@ El pipeline se encargará de renderizar en pantalla la imagen final, pero para e
 
 Primero debemos declarar el puntero al render pipeline:
 
-RenderPipeline* renderPipeline;
+`RenderPipeline* renderPipeline;`
 
 Luego en la etapa de inicialización, instanciamos el pipeline que querramos:
-
+'''
 RenderPipelineWithGeometryAndBackWrite* renderPipelineImp = new RenderPipelineWithGeometryAndBackWrite();
-
-Existen varios tipos de implementaciones de pipelines, variando entre ellas en que tipos de stages se pueden colocar en determinado orden en el pipeline, pero ***RenderPipelineWithGeometryAndBackWrite*** es claramente el más común (también se pueden crear otros si se desea). Esta implementación de pipeline permite colocar un stage que tenga como entrada geometría, y poner stages con imágenes como entrada antes del stage de geometría o posterior a este (la cantidad que queramos).
+renderPipeline = renderPipelineImp;
+'''
+Existen varios tipos de implementaciones de pipelines, variando entre ellas en que tipos de stages se pueden colocar en determinado orden en el pipeline, pero ***RenderPipelineWithGeometryAndBackWrite*** es claramente el más común (también se pueden crear otros si se desea). Esta implementación de pipeline permite colocar un stage que tenga como entrada geometría, y poner stages con imágenes como entrada antes del stage de geometría o posterior a este (la cantidad que queramos). Para la configuración del pipeline, utilizaremos la instancia de renderPipelineImp. 
 
 Luego de esta inicialización, podemos agregar los stages, teniendo en este caso tres posibilidades:
+```
 void addBeforeGeometry(BackBufferWriterStage* stage);
 void addGeometryStage(GeometryStage* stage);
 void addAfterGeometry(BackBufferWriterStage* stage);
-
+```
 Como se puede observar, se puede agregar stages que solo tengan entradas/salidas de imágenes (BackBufferWriter) antes de la etapa de geometría o posterior a esta.
 Luego de hacer un cambio en el pipeline, debe llamarse al siguiente método del mismo para hacer efectivo los cambios:
 
-void updatePipelineScheme();
+`void updatePipelineScheme();`
 
 En este punto ya tenemos configurado nuestro pipeline, solo falta anclarlo al ciclo de render. Para esto, dentro del método ***OnRender()*** de myWindow, colocamos la invocación al render del pipeline:
-
+```
 void myWindow::OnRender(){
 renderPipeline->render();
 }
-
+```
 Con esto ya tendremos nuestro pipeline funcionando (si tuviese stages asignados). Ahora veremos ejemplos de Render Stages que pueden agregarse al pipilene.
 
 ### Creando un Render Pipeline básico
-Empezaremos creando un ejemplo muy sencillo de pipeline, el contendrá solo el renderizado de la escena a partir de geometría de entrada. El método que se utilizará para el renderizado será ***Forward shading*** el cual consiste en que el el mismo shader se computa tanto las posiciones de la geometría, como los materiales, como la iluminación, por lo que al render stage de forward shading le entrará una escena con geometría y como salida generará la imagen final iluminada y con materiales.
+Empezaremos creando un ejemplo muy sencillo pero concreto de pipeline, el cual contendrá solo el renderizado de la escena a partir de geometría de entrada. El método que se utilizará para el renderizado será ***Forward shading*** el cual consiste en que el el mismo shader se computa tanto las posiciones de la geometría, como los materiales, como la iluminación, por lo que al render stage de forward shading le entrará una escena con geometría y como salida generará la imagen final iluminada y con materiales.
 Vamos a ver como realizar esto:
+```
+// Configuramos el render pipeline
+RenderPipelineWithGeometryAndBackWrite* renderPipelineImp = new RenderPipelineWithGeometryAndBackWrite();
+
+// Inicializamos una etapa de geometria forward
+ForwardGeometryStage* geometryStage = getGeometryForwardStage(uiController, scene, renderPipelineImp);
+	
+// Asignamos los stage al pipeline
+renderPipelineImp->addGeometryStage(geometryStage);
+
+// Terminado el pipeline, enviamos a que los cambios se hagan efectivos
+renderPipelineImp->updatePipelineScheme();  
+```
+Esto es toda la configuración necesaria para este pipeline básico (no nos olvidemos de anclar el pipeline al ciclo de rendering).
+
 

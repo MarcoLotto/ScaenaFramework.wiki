@@ -1,0 +1,15 @@
+El render pipeline es el corazón del sistema. Es el encargado de que todo se renderice de manera óptima, ordenada y totalmente configurable. 
+El mismo utiliza ***Stages*** que son etapas de renderizado. Cada stage tiene una función particular, información de entrada (texturas, geometría, luces, etc) y texturas de salida. El stage toma las entradas, aplica su función para la que fué creada y como output genera una o más texturas. Estas a su vez pueden ser tomadas por otro stage para continuar procesando.
+
+![](https://github.com/MarcoLotto/ScaenaFramework/blob/master/Documentation/WikiImages/RenderPipeline1.png)
+
+En la imagen anterior se ejemplifica cómo puede estar conformado un render pipeline. En este caso primero se procesa un stage de obtención de información de sombreado, luego un stage de geometría, en donde se consigue la información de geometría, luego un stage de iluminación, en la cual se toma la información conseguida en los stages de sombreado y geometría y se conforma la imagen final iluminada. A la salida de este stage se encuentra un stage de blur, en el cual se aplica un filtro de blur a la imagen iluminada, luego un filtro de bloom (se simula sobreexposición a la luz) y por último un stage de user interface, agregando la interfaz de usuario a la imagen final. Luego de esto se muestra en pantalla.
+Nótese, que mientras los stages no tengan dependencias que los limiten, cualquiera de estos stages podría cambiar de orden o simplemente no estar en el pipeline. Por ejemplo, si se pusiera el stage de interfaz de usuario antes que el stage de blur, veríamos como el filtro de blur también se le aplicaría a la interfaz de usuario (la veríamos como borrosa).
+
+A continuación se muestra como sería un diseño general del render pipeline:
+
+![](https://github.com/MarcoLotto/ScaenaFramework/blob/master/Documentation/WikiImages/RenderPipeline2.png)
+
+Haciendo uso de un patrón Strategy con ***RenderPipeline***, se permite definir cualquier estructura de pipeline que se desee. Igualmente, para la mayoría de los casos, no es necesario implementar un pipeline nuevo, si no que las implementaciones con las que se contará será suficiente para hacerlo personalizable. 
+La misma idea sigue ***RenderStage***. En este caso, sí es necesario implementar una clase que herede de RenderStage, ya que cada Stage suele tener un comportamiento muy específico.
+Notesé que los RenderStage se componen de multiples OutputResources. Estos no son más que contenedores de texturas a las cuales se les calcula automáticamente y asigna a partir de qué render stage pueden reutilizarse. Justamente de esto es de lo que se encarga el render pipeline, al identificarse que un OutputResource ya no es necesario en un punto del ciclo de renderizado, el pipeline intenta reutilizarlo para ahorrar memoria de video (piensen que aunque parezca que una imagen en memoria de video es poco, la operación de la cual estamos hablando se ejecuta entre 30 y 60 veces por segundo según el framerate, lo que conlleva a mucho trafico de memoria de video).

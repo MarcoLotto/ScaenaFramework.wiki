@@ -4,7 +4,7 @@ Scaena es un framework destinado a realizar aplicaciones multiplataforma con fue
 
 Si es la primera vez que accede a esta wiki recomendamos utilizar el siguiente orden para los temas y basarse en el proyecto ***ExampleProject*** que se encuentra en este repositorio.
 
-### Indice de documentación de uso
+### Documentación de uso del framework
 A continuación se lista el orden recomendado para la documentación de uso del framework. Recordar que en el repositorio se encuentra el proyecto ***ExampleProject*** en el cual se ejemplifica todo lo mencionado aquí:
 
 * [Construcción de un proyecto básico con Scaena](https://github.com/MarcoLotto/ScaenaFramework/wiki/Construcci%C3%B3n-de-un-proyecto-b%C3%A1sico-con-Scaena)

@@ -14,6 +14,10 @@ make
 ```
 This will build all the modules (WindowConnector, Graphics and the example, testProject). It will not build ModelTransformer cause it is not allways necesary and you need de fbx library in order to do so.
 
+If what you want is to build a particular project, then go to your project folder and execute:
+```
+make -f [projectName].makefile
+``` 
 ### Building on Windows
 You must have Visual Studio 2012 or superior installed in order to build the project. Then in order to compile the Graphics library, you simply open the Graphics.sln located in the Graphics folder and build it from Visual Studio. If you want to build an entire project as ExampleProject, go to the ExampleProject folder, open ExampleProject.sln and build it. The same applies to the ModelConverter module.  
 

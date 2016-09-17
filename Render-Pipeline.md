@@ -18,10 +18,10 @@ Primero debemos declarar el puntero al render pipeline:
 `RenderPipeline* renderPipeline;`
 
 Luego en la etapa de inicialización, instanciamos el pipeline que querramos:
-'''
+```
 RenderPipelineWithGeometryAndBackWrite* renderPipelineImp = new RenderPipelineWithGeometryAndBackWrite();
 renderPipeline = renderPipelineImp;
-'''
+```
 Existen varios tipos de implementaciones de pipelines, variando entre ellas en que tipos de stages se pueden colocar en determinado orden en el pipeline, pero ***RenderPipelineWithGeometryAndBackWrite*** es claramente el más común (también se pueden crear otros si se desea). Esta implementación de pipeline permite colocar un stage que tenga como entrada geometría, y poner stages con imágenes como entrada antes del stage de geometría o posterior a este (la cantidad que queramos). Para la configuración del pipeline, utilizaremos la instancia de renderPipelineImp. 
 
 Luego de esta inicialización, podemos agregar los stages, teniendo en este caso tres posibilidades:

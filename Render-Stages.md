@@ -1,4 +1,4 @@
-Los Render Stages son las piezas con la que se forma un Render Pipeline. Estas permiten, a partir de información de entrada (geometría o imágenes, que pueden ser tomadas de una escena, provistas por el usuario, o provenientes de otro stage) generar información de salida (imágenes de salida).
+Los Render Stages son las piezas con la que se forma un Render Pipeline. Estas permiten, a partir de información de entrada (geometría o imágenes, que pueden ser tomadas de una escena, provistas por el usuario, o provenientes de otro stage) generar información de salida (imágenes de salida). Tener en cuanta que si bien existen varios stages creados en Scaena, está pensado para que usuarios avanzados del framework puedan crear sus propios stages.
 
 Si bien en el apartado de ***Render Pipeline*** se vio ejemplos de uso de render stages en un pipeline, aquí veremos algunos ejemplos mas avanzados.
 

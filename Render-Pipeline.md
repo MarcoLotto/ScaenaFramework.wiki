@@ -61,12 +61,12 @@ renderPipelineImp->updatePipelineScheme();
 ```
 Notar que estamos getGeometryForwardStage requiere de un uiController y una escena, la cual le debemos proveer (ver ExampleProject dentro del repositorio para mas información).
 
-En cuanto al método getGeometryForwardStage, devuelve una instancia de un ForwardStage y su implementación sería la siguiente:
+En cuanto al método getGeometryForwardStage, devuelve una instancia de un ForwardStage a partir de una escena (y un controllador de UI para las dimensiones de pantalla) y su implementación sería la siguiente:
 ```
 ForwardGeometryStage* ExamplePipelineBuilder::getGeometryForwardStage(UIController* uiController, Scene* scene, RenderPipelineWithGeometryAndBackWrite* pipeline){
 	vec2 size = uiController->getScreenSize();
 	ForwardGeometryStage* geometryStage = new ForwardGeometryStage(size.x, size.y, false);
-	geometryStage->setScene(scene);  // Le seteo la escena a renderizar al geometry stage
+	geometryStage->setScene(scene); 
 	scene->getLightingManager()->getShadowManager()->setRenderPipeline(pipeline);
 	return geometryStage;
 }

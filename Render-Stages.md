@@ -85,3 +85,45 @@ renderPipelineImp->addGeometryStage(geometryStage);
 renderPipelineImp->addAfterGeometry(userInterfaceStage);
 renderPipelineImp->addAfterGeometry(blurStage);
 ```
+
+### Configuración de Render Pipeline para GeometryDeferredStage
+Previamente mencionamos las caracteristicas del GeometryForwardStage, el cual utilizaba una técnica de renderizado denominada Forward Shading (renderizado de geometría e iluminación ocurren a la vez en un mismo shader). Mencionamos que tenia como ventaja un menor costo de memoria y de ancho de bus de video en transferencia de datos, generalmente escasos en dispositivos móviles, pero que también tenía la desventaja de que todos los objetos eran iluminados independientemente de si luego eran tapados por otros objetos. Eso pone la una limitación a la hora de hacer escenas muy grandes o de poner una gran cantidad de luces. 
+Una alternativa a esa técnica es el Deferred Shading. Esta técnica consiste en dos etapas, una etapa de geometría, la cual toma la geometría y la desglosa en una serie de imágenes (imagen de posición, normales, color difuso y materiales), que luego serán las entradas de una segunda etapa, la etapa de iluminación. Esta última etapa tomará las imágenes y con esos datos calculará la iluminación y generará la imagen final. Notar que solo se está aplicando iluminación a aquellos pixels que finalmente se verán en la imagen final.
+Otra gran ventaja de este método, es que al separar la etapa de iluminación, podemos generar diversos algoritmos de iluminación sin preocuparnos por la geometría (existen algoritmos de iluminación desde muy simples hasta muy complejos).
+La desventaja es un mayor consumo de memoria y ancho de bus de video por el desglose y transporte de la metadata generada.
+
+A continuación podemos ver como se crea la etapa de geometría con este stage:
+```
+DeferredGeometryStage* ExamplePipelineBuilder::getGeometryDeferredStage(UIController* uiController, Scene* scene, RenderPipelineWithGeometryAndBackWrite* pipeline){
+	vec2 size = uiController->getScreenSize();
+	DeferredGeometryStage* geometryStage = new DeferredGeometryStage(size.x, size.y);
+	geometryStage->setScene(scene); 
+	scene->getLightingManager()->getShadowManager()->setRenderPipeline(pipeline);
+	return geometryStage;
+}
+```
+Notar que la creación del stage de geometría es bastante análogo al stage del GeometryForwardStage.
+
+Ahora veremos como utilizar este nuevo stage en la configuración del pipeline:
+```
+// Configuro el render pipeline
+RenderPipelineWithGeometryAndBackWrite* renderPipelineImp = new RenderPipelineWithGeometryAndBackWrite();
+
+// Creamos una etapa de deferred geometry shading (la iluminación ocurre por separado de la geometria)
+DeferredGeometryStage* geometryStage = getGeometryDeferredStage(uiController, scene, renderPipelineImp);
+
+// Ahora creamos una etapa de iluminacion
+vec2 size = uiController->getScreenSize();
+PhongLightingStage* lightingStage = new PhongLightingStage(geometryStage, size.x, size.y);
+lightingStage->setScene(scene);
+
+// Cargamos las etapas al pipeline (geometria e iluminacion ocurren en diferentes etapas)
+renderPipelineImp->addGeometryStage(geometryStage);
+renderPipelineImp->addAfterGeometry(lightingStage);
+	
+// Terminado el pipeline, lo mando a cargar
+renderPipelineImp->updatePipelineScheme();  
+```
+En el ejemplo anterior podemos ver que en el caso del deferred stage, es necesario instanciar una etapa de iluminación. Esta etapa de iluminación será ***PhongLightingStage*** pero podría implementarse cualquier otro método con facilidad ya que no está acoplado a la geometría.
+En resumen, simplemente creamos el GeometryDeferredStage, luego la etapa de iluminación con PhongLightingStage dándole como dependencia la etapa de geometría, el tamaño de pantalla y la escena para conseguir las luces y la agregamos como ***after geometry stage***. 
+

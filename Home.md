@@ -2,7 +2,10 @@ Scaena es un framework destinado a realizar aplicaciones multiplataforma con fue
 
 ¿A que me refiero con fuerte contenido gráfico? Es decir aplicaciones cuyo principal objetivo sea renderizar en pantalla contenido en 3D / 2D. Podría ser por ejemplo una aplicación para diseño de viviendas para arquitectura, un simulador de vuelo, juegos, etc.
 
-Si es la primera vez que accede a esta wiki recomendamos utilizar este orden para los temas y basarse en el proyecto ***ExampleProject*** que se encuentra en este repositorio:
+Si es la primera vez que accede a esta wiki recomendamos utilizar el siguiente orden para los temas y basarse en el proyecto ***ExampleProject*** que se encuentra en este repositorio.
+
+### Indice de documentación de uso
+A continuación se lista el orden recomendado para la documentación de uso del framework. Recordar que en el repositorio se encuentra el proyecto ***ExampleProject*** en el cual se ejemplifica todo lo mencionado aquí:
 
 * [Construcción de un proyecto básico con Scaena](https://github.com/MarcoLotto/ScaenaFramework/wiki/Construcci%C3%B3n-de-un-proyecto-b%C3%A1sico-con-Scaena)
 * [Escenas](https://github.com/MarcoLotto/ScaenaFramework/wiki/Escenas)
@@ -17,7 +20,8 @@ Si es la primera vez que accede a esta wiki recomendamos utilizar este orden par
 * [Render Stages](https://github.com/MarcoLotto/ScaenaFramework/wiki/Render-Stages)
 * [Input & Output del dispositivo](https://github.com/MarcoLotto/ScaenaFramework/wiki/Input-&-Output-del-dispositivo)
 
-Además si se desea un desarrollo y entendimiento mayor del framework, se cuenta con la documentación de arquitectura, la cual contiene descripciones, diagramas de clase/secuencia y decisiones de diseño para los módulos más importantes del sistema. A continuación se detallan los mismos:
+# Documentación de Arquitectura
+Si se desea un desarrollo y entendimiento mayor del framework, se cuenta con la documentación de arquitectura, la cual contiene descripciones, diagramas de clase/secuencia y decisiones de diseño para los módulos más importantes del sistema. A continuación se detallan los mismos:
 * [Esquema general simplificado](https://github.com/MarcoLotto/ScaenaFramework/wiki/Arquitectura:-Esquema-general-simplificado)
 * [Módulo de API gráfica](https://github.com/MarcoLotto/ScaenaFramework/wiki/Arquitectura:-M%C3%B3dulo-de-API-gr%C3%A1fica)
 * [Módulo de texturas](https://github.com/MarcoLotto/ScaenaFramework/wiki/Arquitectura:-M%C3%B3dulo-de-texturas)

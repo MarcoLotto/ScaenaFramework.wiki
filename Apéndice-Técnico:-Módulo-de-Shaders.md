@@ -1,0 +1,12 @@
+En este módulo, se implementarán los shaders más utilizados por los usuarios del framework. Nada impide a aquel usuario que lo requiera, crear nuevos tipos de shaders (esto se explicó en el apartado de Módulo de API Gráfica).
+
+Se implementará entonces los siguientes Shaders:
+* ***Forward Shader:*** Toma como entrada una escena y mediante su información de geometría, cámara e iluminación, renderiza una imagen de la escena ya iluminada y desde la perspectiva de la cámara (esto lo realiza en una única etapa). Muy utilizado para dispositivos con poca memoria de video.
+* ***Deferred Shader:*** Este shader tiene la misma función que el Forward Shader pero lo realiza en dos etapas, una de geometría en donde procesa la información geométrica de la escena (posiciones, normales, tangentes, materiales, etc) y una segunda etapa en donde se realiza la iluminación. La ventaja de este método es que soporta un número mayor de luces en la escena antes de verse afectada la performance, la desventaja es que requiere bastante más memoria de video que el método Forward.
+* ***Filtro de blur:*** Dada una imagen aplica un filtro de blur (efecto borroso a la misma).
+* ***Filtro de bloom:*** Dada una imagen aplica un filtro de bloom (efecto sobreexposición a la luz).
+* ***Filtro de depth of field:*** Dada una imagen y su información de profundidad (depth) genera un efecto de blur a la distancia (es decir los píxeles más alejados de la cámara tendrán un mayor efecto de blur que los más cercanos).
+* ***Diffuse Map:*** Shader para renderizar solo con textura difusa.
+* ***Normal Map:*** Shader para renderizar utilizando un mapa de normales, en donde se modifican las normales del mesh en base a una textura para que la luz afecte como si tuviese una geometría más detallada que la que realmente tiene.
+* ***Parallax Occlusion Mapping (POM):*** Shader para renderizar utilizando un mapa de desplazamiento, en el cual la textura difusa y de normales de un mesh se desplaza dependiendo de su posición y de la posición del ojo de la cámara para simular que el mesh tiene muchos más vértices y detalles que los que realmente tiene.
+* ***Screen Space Ambient Occlusion (SSAO):*** Técnica para atenuar la iluminación en aquellos lugares de la imagen final en que hay más probabilidad de que haya menos luz que en otros. Se consigue resultados más realistas a costo relativamente bajo. Debe usarse en conjunto con Deferred Shading.

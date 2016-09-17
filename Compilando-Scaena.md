@@ -1,43 +1,45 @@
-### Prerequisites
-OpenGL 4.2 or superior must be installed on the client machine before executing the application on Windows and Linux. Make sure also that you have the lastest video drivers installed.
-In Android and IOS the device must be compatible OpenGLES2 or OpenGLES3 (the mayor part of the market devices support this)
+### Pre requisitos
+OpenGl 4.2 o superior debe estar instalado en la maquina cliente antes de ejecutar la aplicación en Windows y/o Linux. Asegúrese que posee los últimos drivers de vídeo instalados.
+En Android e IOS el dispositivo debe ser compatible con OpenGLES2 o OpenGLES 3 (casi la totalidad de los dispositivos del mercado soportan estas características). En el caso de Android, la versión del SO debe ser mayor o igual a 4.1.
 
-### Building on Ubuntu (or other distros)
-First you need to need the GL libraries:
+### Compilando para Ubuntu (u otras distribuciones)
+Primero, se necesitan las librerias de GL:
 ```
 sudo apt-get install freeglut3 freeglut3-dev
 sudo apt-get install libglew-dev
 ```
-Now, go to the proyect main folder (where the Makefile is) and run:
+Ahora, vaya a la carpeta principal del proyecto (donde se encuentra el archivo Makefile) y ejecute:
 ```
 make
 ```
-This will build all the modules (WindowConnector, Graphics and the example, testProject). It will not build ModelTransformer cause it is not allways necesary and you need de fbx library in order to do so.
+Esto compilará todos los módulos (WindowConnector, Graphics y el proyecto de ejemplo, ExampleProject). Esto no compilará ModelTransformer porque no siempre es necesario y se necesita las librerías de fbx para realizar esto.
 
-If what you want is to build a particular project, then go to your project folder and execute:
+Si lo que se desea es compilar un proyecto particular, ir entonces a la carpeta de ese proyecto y ejecutar:
 ```
 make -f [projectName].makefile
 ``` 
-### Building on Windows
-You must have Visual Studio 2012 or superior installed in order to build the project. Then in order to compile the Graphics library, you simply open the Graphics.sln located in the Graphics folder and build it from Visual Studio. If you want to build an entire project as ExampleProject, go to the ExampleProject folder, open ExampleProject.sln and build it. The same applies to the ModelConverter module.  
+### Compilando para Windows
+Se debe contar con Visual Studio 2012 o superior instalado para compilar el proyecto. Luego, para compilar la librería Graphics, simplemente se debe abrir el archivo Graphics.sln localizado en la carpeta del proyecto Graphics y compilarlo desde Visual Studio.
 
-### Building for Android
-Android app can be built in Linux or Windows, but you must have GNU Make installed.
-Also, you must have the Android SDK and NDK in your machine. This can be downloaded here:
-* ***SDK (Android Studio is not required, just SDK):*** https://developer.android.com/studio/index.html
+Si lo que se quiere es compilar un proyecto entero (como por ejemplo ExampleProject), ir a la carpeta de ese proyecto, abrir por ejemplo ExampleProject.sln y compilarlo desde Visual Studio (todas sus dependencias incluida Graphics se compilarán automáticamente). Esto mismo aplica para el proyecto ModelTransformer.
+ 
+### Compilando para Android
+La aplicación para Android puede compilarse tanto desde Linux como desde Windows, pero debe contarse con el programa GNU Make instalado. 
+Además, debe contarse con Android SDK y NDK en su máquina. Estos dos pueden ser descargados oficialmente desde aquí:
+* ***SDK (Android Studio no es requerido, solo el SDK):*** https://developer.android.com/studio/index.html
 * ***NDK:*** https://developer.android.com/ndk/downloads/index.html
 
-Once downloaded, go to the SDK folder and locate the ***SDK Manager***. Execute it and make sure to get the lastest versions.
+Una vez descargado, ir a la carpeta del SDK y ejecutar el archivo ***SDK Manager***. Al ejecutarlo, le permitirá actualizar las versiones de Android del SDK, asegurarse de obtener las últimas versiones.
 
-Then go to YOUR project folder (ex. ExampleProject) where the file android-build.makefile resides and execute:
+Luego ir a la carpeta de ***su proyecto*** (por ej. ExampleProject) donde se encuentra el archivo android-build.makefile. Para generar el apk ejecutar lo siguiente (por defecto con api-key debug):
 ```
 make -f android-build.makefile ANDROID_SDK_DIR=[path to sdk/tools] ANDROID_NDK_DIR=[path to ndk folder]
 ```
-for example:
+por ejemplo:
 ```
 make -f android-build.makefile ANDROID_SDK_DIR=C:/Users/Marco/Documents/android-sdk/tools ANDROID_NDK_DIR=C:/Users/Marco/Documents/android-ndk-r10
 ```
-This will generate the .apk and will install it on your device if connected.
+Esto generará el ***.apk*** y lo instalará en su dispositivo si el mismo está conectado.
 
 ### IOS
-Comming soon...
+Próximamente...

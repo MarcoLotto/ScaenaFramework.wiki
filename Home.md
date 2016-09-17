@@ -7,6 +7,7 @@ Si es la primera vez que accede a esta wiki recomendamos utilizar el siguiente o
 ### Documentación de uso del framework
 A continuación se lista el orden recomendado para la documentación de uso del framework. Recordar que en el repositorio se encuentra el proyecto ***ExampleProject*** en el cual se ejemplifica todo lo mencionado aquí:
 
+* [Compilando un proyecto de Scaena](https://github.com/MarcoLotto/ScaenaFramework/wiki/Compilando-Scaena)
 * [Construcción de un proyecto básico con Scaena](https://github.com/MarcoLotto/ScaenaFramework/wiki/Construcci%C3%B3n-de-un-proyecto-b%C3%A1sico-con-Scaena)
 * [Escenas](https://github.com/MarcoLotto/ScaenaFramework/wiki/Escenas)
 * [Archivos de escena](https://github.com/MarcoLotto/ScaenaFramework/wiki/Archivos-de-escena)

@@ -29,7 +29,7 @@ Además, debe contarse con Android SDK y NDK en su máquina. Estos dos pueden se
 * ***SDK (Android Studio no es requerido, solo el SDK):*** https://developer.android.com/studio/index.html
 * ***NDK:*** https://developer.android.com/ndk/downloads/index.html
 
-Una vez descargado, ir a la carpeta del SDK y ejecutar el archivo ***SDK Manager***. Al ejecutarlo, le permitirá actualizar las versiones de Android del SDK, asegurarse de obtener las últimas versiones.
+Una vez descargado, ir a la carpeta del SDK y ejecutar el archivo ***SDK Manager***. Al ejecutarlo, le permitirá actualizar las versiones de Android del SDK. Instale todo el contenido del paquete ***Android 4.0.3 (API 15)*** (la versión es muy importante).
 
 Luego ir a la carpeta de ***su proyecto*** (por ej. ExampleProject) donde se encuentra el archivo android-build.makefile. Para generar el apk ejecutar lo siguiente (por defecto con api-key debug):
 ```

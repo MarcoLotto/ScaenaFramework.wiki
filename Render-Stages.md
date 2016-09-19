@@ -89,7 +89,7 @@ renderPipelineImp->addAfterGeometry(blurStage);
 ### Configuración de Render Pipeline para GeometryDeferredStage
 Previamente mencionamos las caracteristicas del GeometryForwardStage, el cual utilizaba una técnica de renderizado denominada Forward Shading (renderizado de geometría e iluminación ocurren a la vez en un mismo shader). Mencionamos que tenia como ventaja un menor costo de memoria y de ancho de bus de video en transferencia de datos, generalmente escasos en dispositivos móviles, pero que también tenía la desventaja de que todos los objetos eran iluminados independientemente de si luego eran tapados por otros objetos. Eso pone la una limitación a la hora de hacer escenas muy grandes o de poner una gran cantidad de luces. 
 
-Una alternativa a esa técnica es el Deferred Shading. Esta técnica consiste en dos etapas, una etapa de geometría, la cual toma la geometría y la desglosa en una serie de imágenes (imagen de posición, normales, color difuso y materiales), que luego serán las entradas de una segunda etapa, la etapa de iluminación. Esta última etapa tomará las imágenes y con esos datos calculará la iluminación y generará la imagen final. Notar que solo se está aplicando iluminación a aquellos pixels que finalmente se verán en la imagen final.
+Una alternativa a esa técnica es el Deferred Shading. Esta técnica consiste en dos etapas, una etapa de geometría, la cual toma la geometría y la desglosa en una serie de imágenes (imagen de profundidad a la cámara, normales, color difuso y materiales), que luego serán las entradas de una segunda etapa, la etapa de iluminación. Esta última etapa tomará las imágenes y con esos datos calculará la iluminación y generará la imagen final. Notar que solo se está aplicando iluminación a aquellos pixels que finalmente se verán en la imagen final.
 Otra gran ventaja de este método, es que al separar la etapa de iluminación, podemos generar diversos algoritmos de iluminación sin preocuparnos por la geometría (existen algoritmos de iluminación desde muy simples hasta muy complejos).
 La desventaja es un mayor consumo de memoria y ancho de bus de video por el desglose y transporte de la metadata generada.
 
@@ -130,7 +130,7 @@ En resumen, simplemente creamos el GeometryDeferredStage, luego la etapa de ilum
 
 ### Configuración de Render Pipeline con DepthOfFieldStage
 El depth of field es un efecto en el cual el blur se aplica a medida que la geometría se aleja del punto de visión de la cámara (o a la inversa, depende como se configure). Es decir, objetos o puntos cercanos los veremos con normalidad, mientras que los mas lejanos los veremos cada vez mas borrosos. Este es un efecto que queda muy bien visualmente y nos permite disminuir detalles en la lejanía sin que sea tan notorio, mejorando así la performance.
-Notar que para aplicar este stage ***es necesario utilizar un Deferred Stage*** ya que utiliza metadata generada por este.
+Notar que para aplicar este stage ***es necesario utilizar un Deferred Stage*** ya que utiliza metadata generada por este. Además por la implementación de este stage, solo puede utilizarse en ***PC's*** que sean capaces de correr ***OpengGL 4.0 o superior*** (porque se utilizan subrutinas por el momento, que es un añadido de esta versión de openGL).
 
 Como la configuración de pipeline es análoga a todos los ejemplos anteriores, nos limitaremos a mostrar únicamente la creación de este stage en particular.
 ```

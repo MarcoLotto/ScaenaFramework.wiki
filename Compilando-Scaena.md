@@ -41,5 +41,7 @@ make -f android-build.makefile ANDROID_SDK_DIR=C:/Users/Marco/Documents/android-
 ```
 Esto generará el ***.apk*** y lo instalará en su dispositivo si el mismo está conectado.
 
-### IOS
-Próximamente...
+### Compilando para IOS
+Para compilar una aplicación IOS, se necesita clonar este repositorio en un sistema operativo Mac. Luego se debe ir a la carpeta de su proyecto (por ejemplo ***ExampleProject*** o ***ClothDemo***). Allí encontrará un archivo llamado IOS_Project.xcodeproj que es un archivo de proyecto de Xcode.
+Se debe abrir ese archivo con Xcode y compilarlo. Notar que para ejecutar la aplicación en un dispositivo físico se necesitará de un certificado de desarrollador de Apple (los cuales son pagos), pero en el caso de no poseer uno, igualmente puede ejecutarse en un emulador (Xcode provee emuladores para varios dispositivos).
+

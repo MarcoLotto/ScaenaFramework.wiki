@@ -33,3 +33,7 @@ Si se desea un desarrollo y entendimiento mayor del framework, se cuenta con la 
 * [Módulo de Shaders](https://github.com/MarcoLotto/ScaenaFramework/wiki/Arquitectura:-M%C3%B3dulo-de-Shaders)
 * [Módulo de User Interface](https://github.com/MarcoLotto/ScaenaFramework/wiki/Arquitectura:-M%C3%B3dulo-de-User-Interface)
 * [Compatibilidad con plataformas (IOS / Android / PC)](https://github.com/MarcoLotto/ScaenaFramework/wiki/Arquitectura:-Compatibilidad-con-plataformas-(IOS---Android---PC))
+
+### Test sessions
+Se utiliza hoy en día un proyecto específicamente realizado para implementar tests. Lo único que se debe realizar es ir a la carpeta de ***Graphics/Test***, entrar al archivo de solución de ***Visual Studio Test.sln*** y ejecutarlo. 
+Esto arrojará por consola si algún test terminó con error o si terminaron exitosos.

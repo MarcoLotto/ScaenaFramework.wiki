@@ -35,7 +35,7 @@ Si se desea un desarrollo y entendimiento mayor del framework, se cuenta con la 
 * [Compatibilidad con plataformas (IOS / Android / PC)](https://github.com/MarcoLotto/ScaenaFramework/wiki/Arquitectura:-Compatibilidad-con-plataformas-(IOS---Android---PC))
 
 ### Test sessions
-Para la ejecución de tests unitarios y de integración se utilizará un proyecto denominado ***Test*** dentro del directorio ***Graphics/Test***. Para correr los tests se debe entrar al archivo de solución de Visual Studio ***Test.sln***, compilarlo y ejecutarlo. Esto correrá todos los tests e informará por consola el resultado.
+Para la ejecución de tests unitarios y de integración se utilizará un proyecto denominado ***Test*** dentro del directorio ***Graphics/Test***. Para correr los mismos se debe entrar al archivo de solución de Visual Studio ***Test.sln***, compilarlo y ejecutarlo. Esto correrá todos los tests e informará por consola el resultado.
 
 Además el framework se probó en los siguientes dispositivos, siendo todo compatibles:
 * Moto G (Primera Generación), Android 4.3

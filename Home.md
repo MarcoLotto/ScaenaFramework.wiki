@@ -37,7 +37,9 @@ Si se desea un desarrollo y entendimiento mayor del framework, se cuenta con la 
 ### Test sessions
 Para la ejecución de tests unitarios y de integración se utilizará un proyecto denominado ***Test*** dentro del directorio ***Graphics/Test***. Para correr los mismos se debe entrar al archivo de solución de Visual Studio ***Test.sln***, compilarlo y ejecutarlo. Esto correrá todos los tests e informará por consola el resultado.
 
-Además el framework se probó en los siguientes dispositivos, siendo todo compatibles:
+Además el framework se probó en los siguientes dispositivos, siendo todos compatibles:
+* PC, Windows 7, 8, 10
+* PC, Ubuntu 14
 * Moto G (Primera Generación), Android 4.3
 * Moto G (Primera Generación), Android 5.1
 * Moto G (Tercera Generación), Android 6.0
